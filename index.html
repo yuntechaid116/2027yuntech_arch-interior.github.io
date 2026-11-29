@@ -352,35 +352,30 @@ const pad=n=>String(n).padStart(2,'0');
 /* 作品分類（名稱可直接改） */
 const CATS=['分類1','分類2','分類3','分類4','分類5'];
 /* 作品：一件一行。cat 分類｜zh 中文名｜en 英文名｜name 作者｜advisor 指導老師
-   img 主圖路徑 例 'works/01.jpg'｜ratio 圖寬÷高（直式 3:4 = 0.75）｜text 作品說明 */
+   img 主圖路徑 例 'images/w01.jpg'｜imgs 其他圖面清單 例 ['images/w01-1.jpg']｜ratio 圖寬÷高（直式 3:4 = 0.75）｜text 作品說明 */
 const WORKS=[
-  {cat:'分類1', zh:'縫隙裡的公共', en:'Commons in the Gaps', name:'學生 01', advisor:'待定', img:'', ratio:0.75, text:''},
-  {cat:'分類2', zh:'慢下來的車站', en:'A Slower Station', name:'學生 02', advisor:'待定', img:'', ratio:1, text:''},
-  {cat:'分類3', zh:'漂流的教室', en:'Drifting Classroom', name:'學生 03', advisor:'待定', img:'', ratio:1.33, text:''},
-  {cat:'分類4', zh:'留白之屋', en:'House of Blank Space', name:'學生 04', advisor:'待定', img:'', ratio:0.8, text:''},
-  {cat:'分類5', zh:'市場的第二層', en:'The Market Upstairs', name:'學生 05', advisor:'待定', img:'', ratio:0.7, text:''},
-  {cat:'分類1', zh:'河岸記憶', en:'Riverbank Memory', name:'學生 06', advisor:'待定', img:'', ratio:1.2, text:''},
-  {cat:'分類2', zh:'借景', en:'Borrowed Scenery', name:'學生 07', advisor:'待定', img:'', ratio:0.75, text:''},
-  {cat:'分類3', zh:'夜的邊界', en:'Edges of Night', name:'學生 08', advisor:'待定', img:'', ratio:1, text:''},
-  {cat:'分類4', zh:'拆與留', en:'Remove and Remain', name:'學生 09', advisor:'待定', img:'', ratio:1.33, text:''},
-  {cat:'分類5', zh:'共食的廚房', en:'Shared Kitchen', name:'學生 10', advisor:'待定', img:'', ratio:0.8, text:''},
-  {cat:'分類1', zh:'光的刻度', en:'Measures of Light', name:'學生 11', advisor:'待定', img:'', ratio:0.7, text:''},
-  {cat:'分類2', zh:'未完成的街角', en:'Unfinished Corner', name:'學生 12', advisor:'待定', img:'', ratio:1.2, text:''},
-  {cat:'分類3', zh:'縫隙裡的公共', en:'Commons in the Gaps', name:'學生 13', advisor:'待定', img:'', ratio:0.75, text:''},
-  {cat:'分類4', zh:'慢下來的車站', en:'A Slower Station', name:'學生 14', advisor:'待定', img:'', ratio:1, text:''},
-  {cat:'分類5', zh:'漂流的教室', en:'Drifting Classroom', name:'學生 15', advisor:'待定', img:'', ratio:1.33, text:''},
-  {cat:'分類1', zh:'留白之屋', en:'House of Blank Space', name:'學生 16', advisor:'待定', img:'', ratio:0.8, text:''},
-  {cat:'分類2', zh:'市場的第二層', en:'The Market Upstairs', name:'學生 17', advisor:'待定', img:'', ratio:0.7, text:''},
-  {cat:'分類3', zh:'河岸記憶', en:'Riverbank Memory', name:'學生 18', advisor:'待定', img:'', ratio:1.2, text:''},
-  {cat:'分類4', zh:'借景', en:'Borrowed Scenery', name:'學生 19', advisor:'待定', img:'', ratio:0.75, text:''},
-  {cat:'分類5', zh:'夜的邊界', en:'Edges of Night', name:'學生 20', advisor:'待定', img:'', ratio:1, text:''},
-  {cat:'分類1', zh:'拆與留', en:'Remove and Remain', name:'學生 21', advisor:'待定', img:'', ratio:1.33, text:''},
-  {cat:'分類2', zh:'共食的廚房', en:'Shared Kitchen', name:'學生 22', advisor:'待定', img:'', ratio:0.8, text:''},
-  {cat:'分類3', zh:'光的刻度', en:'Measures of Light', name:'學生 23', advisor:'待定', img:'', ratio:0.7, text:''},
-  {cat:'分類4', zh:'未完成的街角', en:'Unfinished Corner', name:'學生 24', advisor:'待定', img:'', ratio:1.2, text:''},
-  {cat:'分類5', zh:'縫隙裡的公共', en:'Commons in the Gaps', name:'學生 25', advisor:'待定', img:'', ratio:0.75, text:''},
-  {cat:'分類1', zh:'慢下來的車站', en:'A Slower Station', name:'學生 26', advisor:'待定', img:'', ratio:1, text:''},
-  {cat:'分類2', zh:'漂流的教室', en:'Drifting Classroom', name:'學生 27', advisor:'待定', img:'', ratio:1.33, text:''},
+  {cat:'分類1', zh:"空間修補", en:"Spatial Repair", name:'測試 01', advisor:'待補', img:'images/w01.jpg', imgs:["images/w01-1.jpg", "images/w01-2.jpg"], ratio:1.417, text:"可循環模矩設計與製造。（測試資料：作者與說明待補）"},
+  {cat:'分類2', zh:"再相遇", en:"Re-encounter", name:'測試 02', advisor:'待補', img:'images/w02.jpg', imgs:["images/w02-1.jpg", "images/w02-2.jpg"], ratio:1.788, text:"人與收容動物重新相遇。（測試資料：作者與說明待補）"},
+  {cat:'分類3', zh:"尋埕", en:"", name:'測試 03', advisor:'待補', img:'images/w03.jpg', imgs:["images/w03-1.jpg", "images/w03-2.jpg"], ratio:1.489, text:"（測試資料：作者與說明待補）"},
+  {cat:'分類4', zh:"罅棧", en:"", name:'測試 04', advisor:'待補', img:'images/w04.jpg', imgs:["images/w04-1.jpg", "images/w04-2.jpg"], ratio:1.413, text:"（測試資料：作者與說明待補）"},
+  {cat:'分類5', zh:"幼兒探索學習空間", en:"Upward Unbound", name:'測試 05', advisor:'待補', img:'images/w05.jpg', imgs:["images/w05-1.jpg", "images/w05-2.jpg", "images/w05-3.jpg"], ratio:1.421, text:"高密度都市中的幼兒探索學習空間。（測試資料：作者與說明待補）"},
+  {cat:'分類1', zh:"拾趣再續", en:"The Third Act", name:'測試 06', advisor:'待補', img:'images/w06.jpg', imgs:["images/w06-1.jpg", "images/w06-2.jpg"], ratio:1.778, text:"建構第三人生：興趣探索 × 社區活動中心設計。（測試資料：作者與說明待補）"},
+  {cat:'分類2', zh:"市井邊界", en:"", name:'測試 07', advisor:'待補', img:'images/w07.jpg', imgs:["images/w07-1.jpg", "images/w07-2.jpg"], ratio:1.414, text:"溪湖的日常延伸。（測試資料：作者與說明待補）"},
+  {cat:'分類3', zh:"豬隻養殖業轉型觀光", en:"", name:'測試 08', advisor:'待補', img:'images/w08.jpg', imgs:["images/w08-1.jpg", "images/w08-2.jpg"], ratio:1.419, text:"從生產場域走向體驗場域。（測試資料：作者與說明待補）"},
+  {cat:'分類4', zh:"棲居之外", en:"Life Beyond Living", name:'測試 09', advisor:'待補', img:'images/w09.jpg', imgs:["images/w09-1.jpg", "images/w09-2.jpg"], ratio:1.778, text:"以生活外溢重構垂直居住的鄰里關係。（測試資料：作者與說明待補）"},
+  {cat:'分類5', zh:"聚所・旭海", en:"", name:'測試 10', advisor:'待補', img:'images/w10.jpg', imgs:["images/w10-1.jpg", "images/w10-2.jpg"], ratio:1.797, text:"山海共生渡假村設計。（測試資料：作者與說明待補）"},
+  {cat:'分類1', zh:"暫態", en:"", name:'測試 11', advisor:'待補', img:'images/w11.jpg', imgs:["images/w11-1.jpg", "images/w11-2.jpg"], ratio:1.776, text:"（測試資料：作者與說明待補）"},
+  {cat:'分類2', zh:"山林續寫", en:"", name:'測試 12', advisor:'待補', img:'images/w12.jpg', imgs:["images/w12-1.jpg", "images/w12-2.jpg"], ratio:1.778, text:"（測試資料：作者與說明待補）"},
+  {cat:'分類3', zh:"Everything in Flow", en:"Everything in Flow", name:'測試 13', advisor:'待補', img:'images/w13.jpg', imgs:["images/w13-1.jpg", "images/w13-2.jpg"], ratio:0.700, text:"（測試資料：作者與說明待補）"},
+  {cat:'分類4', zh:"城市毛點", en:"PAWCHOR", name:'測試 14', advisor:'待補', img:'images/w14.jpg', imgs:["images/w14-1.jpg", "images/w14-2.jpg"], ratio:1.414, text:"溝裡動物之家再造設計。（測試資料：作者與說明待補）"},
+  {cat:'分類5', zh:"片刻之間", en:"", name:'測試 15', advisor:'待補', img:'images/w15.jpg', imgs:["images/w15-1.jpg", "images/w15-2.jpg"], ratio:1.778, text:"空間體驗 × 共享空間 × 市場活化。（測試資料：作者與說明待補）"},
+  {cat:'分類1', zh:"續域新境", en:"New Continuum", name:'測試 16', advisor:'待補', img:'images/w16.jpg', imgs:["images/w16-1.jpg", "images/w16-2.jpg"], ratio:1.416, text:"（測試資料：作者與說明待補）"},
+  {cat:'分類2', zh:"簷下相逢", en:"Under the Eaves", name:'測試 17', advisor:'待補', img:'images/w17.jpg', imgs:["images/w17-1.jpg", "images/w17-2.jpg", "images/w17-3.jpg", "images/w17-4.jpg"], ratio:1.405, text:"（測試資料：作者與說明待補）"},
+  {cat:'分類3', zh:"共享層級的日常皺褶", en:"A Symbiotic Settlement", name:'測試 18', advisor:'待補', img:'images/w18.jpg', imgs:["images/w18-1.jpg", "images/w18-2.jpg"], ratio:1.778, text:"「社福移工跨文化適應 × 高齡生活」共生聚落。（測試資料：作者與說明待補）"},
+  {cat:'分類4', zh:"不老頭家烏托邦", en:"", name:'測試 19', advisor:'待補', img:'images/w19.jpg', imgs:["images/w19-1.jpg", "images/w19-2.jpg", "images/w19-3.jpg"], ratio:1.417, text:"失智共生的樂活聚落 × 開啟高齡新經濟。（測試資料：作者與說明待補）"},
+  {cat:'分類5', zh:"遺構角落", en:"", name:'測試 20', advisor:'待補', img:'images/w20.jpg', imgs:["images/w20-1.jpg", "images/w20-2.jpg", "images/w20-3.jpg"], ratio:1.778, text:"城市的未來縫隙。（測試資料：作者與說明待補）"},
+  {cat:'分類1', zh:"建國續章", en:"", name:'測試 21', advisor:'待補', img:'images/w21.jpg', imgs:[], ratio:1.415, text:"虎尾建國二村再生計畫。（測試資料：作者與說明待補）"},
+  {cat:'分類2', zh:"Innovation Habitat", en:"Innovation Habitat", name:'測試 22', advisor:'待補', img:'images/w22.jpg', imgs:["images/w22-1.jpg", "images/w22-2.jpg"], ratio:0.704, text:"（測試資料：作者與說明待補）"},
 ];
 const DEFAULT_TEXT='作品說明待補。';
 
@@ -613,16 +608,16 @@ function setHash(h){try{history.replaceState(null,'','#'+h)}catch(e){}}
 function focusWork(i){if(!LIST.includes(i)){FILT='全部';drawFilt();buildWall()}const k=LIST.indexOf(i);cur=k;rot=target=A[k];renderWall();caption()}
 function openWork(i){openI=i;openKind='work';const w=WORKS[i];
   sheet.innerHTML=decoSVG+`<button class="x" data-x>關閉</button><div class="dg">
-   <div><div class="bigart ticks">${w.img?`<img src="${w.img}" alt="${w.zh}" style="width:100%;display:block">`:art(i,w.ratio)}</div>
-     <div class="thumbs">${[1,2,3].map(t=>`<div>${art(i*31+t+40,4/3)}</div>`).join('')}</div></div>
+   <div><div class="bigart ticks" data-g="0" style="cursor:zoom-in">${w.img?`<img src="${w.img}" alt="${w.zh}" style="width:100%;display:block">`:art(i,w.ratio)}</div>
+     <div class="thumbs">${(w.imgs&&w.imgs.length?w.imgs:[0,0,0]).map((src,t)=>`<div data-g="${t+1}" style="cursor:zoom-in">${src?`<img src="${src}" alt="" style="width:100%;height:100%;object-fit:cover;display:block">`:art(i*31+t+41,4/3)}</div>`).join('')}</div></div>
    <div class="info"><h2 class="vt">${w.zh}</h2><div class="no">No.${pad(i+1)}　${w.cat}</div><p class="en2">${w.en}</p>
      <dl><dt>作者</dt><dd>${w.name}</dd><dt>指導老師</dt><dd>${w.advisor}</dd><dt>類別</dt><dd>${w.cat}</dd></dl>
      <p class="txt">${w.text||DEFAULT_TEXT}</p><div class="pn"><button data-s="-1">← 上一件</button><button data-s="1">下一件 →</button></div>
-     <p class="dk">目前圖面與文字為示意佔位，作品完成後替換。</p></div></div>`;
+     ${w.img?'':'<p class="dk">目前圖面與文字為示意佔位，作品完成後替換。</p>'}</div></div>`;
   showSheet('work-'+pad(i+1),w.zh);
 }
 function showSheet(h,label){det.setAttribute('aria-label',label);sheet.scrollTop=0;det.classList.add('on');setHash(h);sheet.querySelector('.x').focus()}
-sheet.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.x!==undefined)return closeOv();if(b.dataset.s)stepOv(+b.dataset.s)});
+sheet.addEventListener('click',e=>{const g=e.target.closest('[data-g]');if(g&&openKind==='work'){const w=WORKS[openI];if(w.img){const L=[w.img,...(w.imgs||[])].map((src,k)=>({img:src,label:`${w.zh} ${pad(k+1)}`}));openLB(L,Math.min(+g.dataset.g,L.length-1))}return}const b=e.target.closest('button');if(!b)return;if(b.dataset.x!==undefined)return closeOv();if(b.dataset.s)stepOv(+b.dataset.s)});
 function stepOv(d){if(openKind==='work'){const n=LIST.length,k=(LIST.indexOf(openI)+d+n)%n;goW(k);openWork(LIST[k])}}
 function closeOv(){const was=det.classList.contains('on');$$('.ov.on').forEach(o=>o.classList.remove('on'));if(was)setHash(view)}
 $$('.veil,[data-x]').forEach(b=>b.addEventListener('click',closeOv));
